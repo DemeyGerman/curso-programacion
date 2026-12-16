@@ -12,3 +12,4 @@ echo "Sub-total = " . $sub_total . "\n" ;
 $calc_iva = $precio * $cantidad * ($iva / 100) ;
 echo "IVA       = " . $calc_iva . "(" . $iva . "%)" . "\n"  ;
 echo "Total     = " . $sub_total + $calc_iva ;
+// Se señaló la línea 7 porque al no tener (;) la linea anterior lo asumió como continuación de la instrucción
