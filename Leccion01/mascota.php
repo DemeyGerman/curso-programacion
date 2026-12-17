@@ -1,7 +1,8 @@
 <?php
 // Mascota PHP
 $nombre = "Tommy";
-$especie = "Basset hound";
+$especie = "gata" ;
 $edad = 4;
-$tipo = "perro" ;
-echo $nombre . " es un perro " . $especie . " de " . $edad . " años ";
+$raza = "siamesa";
+
+echo $nombre . " es un(a) " . $especie . " " . $raza . " de " . $edad . " años\n";
