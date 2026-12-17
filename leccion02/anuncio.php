@@ -1,6 +1,6 @@
 <?php
 // Ejercicio 3. Crear anuncio
-// Un anuncio de mascota se publica solo si tiene nombre, teléfono y fot
+// Un anuncio de mascota se publica solo si tiene nombre, teléfono y foto
 
 $nombre = "Pet Shop Caracas" ;
 $telefono = "+99 123 7654321" ;
